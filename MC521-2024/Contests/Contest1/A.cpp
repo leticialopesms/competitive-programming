@@ -40,7 +40,21 @@ typedef set<string> ss;
 const int MAX_N = 1000000007;
 
 void solve(){
+    int n;
+    cin >> n;
+    int planes[n+1];
 
+    for (int i = 1; i <= n; ++i) {
+        cin >> planes[i];
+    }
+
+    for (int i = 1; i < n; ++i) {
+        if (planes[planes[planes[i]]] == i) {
+            cout << "YES" << endl;
+            return;
+        }
+    }
+    cout << "NO" << endl;
 }
 
 int main(){
