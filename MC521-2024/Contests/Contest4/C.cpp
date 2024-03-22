@@ -39,7 +39,41 @@ typedef set<string> ss;
 
 const int MAX_N = 1000000007;
 
-void solve(){
+
+mii mapa;
+
+int fatoracao(int n){
+    // contabilizar cada fração
+    // ir dividindo até n
+    if (n < 4) return 1;
+    int cont = 0;
+    int fator = 2;
+    while (fator <= n) {
+        if (n % fator == 0) {
+            cont++;
+            mapa[fator]++;
+            n /= fator;
+        }
+        else {
+            fator++;
+        }
+    }
+    return cont;
+}
+
+void solve(int n){
+    int cnt = fatoracao(n);
+    cout << cnt << endl;
+
+    int t = 1;
+    while (fatoracao(n) <= fatoracao(t)){
+        
+    }
+
+    // imprimindo o mapa
+    for (auto it = mapa.begin(); it != mapa.end(); it++){
+        cout << it->first << " " << it->second << endl;
+    }
 
 }
 
@@ -50,6 +84,9 @@ int main(){
     // cin >> t;
     // while (t--)
     //   solve();
-    solve();
+    int n;
+    cin >> n;
+    // while (cin >> n)
+        solve(n);
     return 0;
 }
