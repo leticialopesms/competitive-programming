@@ -1,0 +1,14 @@
+# Ignore Visual Studio Code settings
+.vscode
+
+# Ignore output directory
+output/
+build/
+bin/
+
+# Compiled executables
+*.o
+*.out
+
+# Ignore Python bytecode files
+__pycache__/
