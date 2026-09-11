@@ -4,7 +4,7 @@ Vjudge: [MC621/MC821 2026-09-04](https://vjudge.net/contest/846892)
 
 ## Solved Problems
 
-- A - [Complicated GCD](hhttps://vjudge.net/problem/CodeForces-664A)
+- A - [Complicated GCD](https://vjudge.net/problem/CodeForces-664A)
 
 - B - [Barnicle](https://vjudge.net/problem/CodeForces-697B)
 
