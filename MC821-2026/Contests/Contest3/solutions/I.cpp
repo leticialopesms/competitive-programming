@@ -86,7 +86,7 @@ void string_to_bignum(string s, bignum *n){
 }
 
 void initialize_bignum(bignum *n) {
-    int i; /* counter */
+    int i;
     n->signbit = PLUS;
     n->lastdigit = 0;
     for (i = 0; i < MAXDIGITS; i++) {
@@ -235,8 +235,6 @@ void multiply_bignum(bignum * a, bignum * b, bignum * c){
 
 bignum * fibonacci(int n, bignum * f) {
     bignum f_n_2, f_n_1, res;
-    initialize_bignum(&f_n_2);
-    initialize_bignum(&f_n_1);
     initialize_bignum(&res);
     ll_to_bignum(0, &f_n_2);
     ll_to_bignum(1, &f_n_1);
@@ -259,12 +257,10 @@ bignum * fibonacci(int n, bignum * f) {
     return f;
 }
 
-vector<bignum> fibonacci_dp(int n) {
+vector<bignum> precompute_fibonacci(int n) {
     vector<bignum> fib(n + 1);
-    initialize_bignum(&fib[0]); // F_0
-    ll_to_bignum(0, &fib[0]);
-    initialize_bignum(&fib[1]); // F_1
-    ll_to_bignum(1, &fib[1]);
+    ll_to_bignum(0, &fib[0]);   // F_0
+    ll_to_bignum(1, &fib[1]);   // F_1
     // F_i = F_{i-2} + F_{i-1}
     for (int i = 2; i <= n; i++) {
         add_bignum(&fib[i - 2], &fib[i - 1], &fib[i]);
@@ -274,7 +270,7 @@ vector<bignum> fibonacci_dp(int n) {
 
 void solve(){
     int n;
-    vector<bignum> fib_array = fibonacci_dp(5000);
+    vector<bignum> fib_array = precompute_fibonacci(5000);
     bignum fib;
     initialize_bignum(&fib);
     while(cin >> n) {
