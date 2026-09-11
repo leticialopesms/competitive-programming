@@ -1,4 +1,4 @@
-# Contest 1 - 21.08.2026
+# Contest 2 - 28.08.2026
 
 Vjudge: [MC621/MC821 2026-08-28](https://vjudge.net/contest/844840)
 
