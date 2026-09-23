@@ -1,6 +1,6 @@
 # Contest 4 - 11.09.2026
 
-Vjudge: [MC621/MC821 2026-09-12](https://vjudge.net/contest/848744)
+Vjudge: [MC621/MC821 2026-09-11](https://vjudge.net/contest/848744)
 
 ## Solved Problems
 
